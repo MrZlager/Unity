@@ -1,0 +1,8 @@
+#Mon Nov 30 14:33:16 EET 2026
+CLOUDS=3
+FOG_VANILLA_CLOUD=0
+LIGHT_SHAFT=false
+SHADOW_COLOR=false
+TAA=false
+shadowDistance=192.0
+shadowMapResolution=1536
