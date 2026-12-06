@@ -1741,6 +1741,10 @@ file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge (1).jar"
 hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
 
 [[files]]
+file = "push_update.bat"
+hash = "22a24d32d45a53453ae343eda8e4838be739a703540ac67678d8770567850fe8"
+
+[[files]]
 file = "resourcepacks/BookOfDragons_RU_pack-5.zip"
 hash = "5a9307e6c3d75e5ad55a5876cf43b2e071bcd33a3173bbe67813a65e02bf1b0e"
 
