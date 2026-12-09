@@ -1421,6 +1421,10 @@ file = "mods/cwb-5.0.0+1.21.0.neoforge.jar"
 hash = "6c687b0415202f054724576cc64e6618cff784f0eb8d98a480286f3de37b7557"
 
 [[files]]
+file = "mods/defaultoptions-neoforge-1.21.1-21.1.8.jar"
+hash = "d12790dc1f0857778d282c00ad5be56882ac6fce44769c1f012be09b5604874a"
+
+[[files]]
 file = "mods/diegesis-neoforge-1.21.1-1.0.0-beta.13.jar"
 hash = "8c522c713b0ea622ebd2e59a8e2577447919ee039c481becb4d1cb574090db37"
 
