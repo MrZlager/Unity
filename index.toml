@@ -1269,6 +1269,10 @@ file = "mods/Oh-The-Trees-Youll-Grow-neoforge-1.21.1-5.3.6.jar"
 hash = "457fe8cb11b46c786b1e171ad0e000552e80e1f72cc6d48990ad2e322823390b"
 
 [[files]]
+file = "mods/Patchouli-1.21.1-93-NEOFORGE.jar"
+hash = "959af52ed6640c316c3a8469203420be4aeea11ad6603890ba83bf48f5d9f993"
+
+[[files]]
 file = "mods/PlayerAnimationLibNeoforge-1.1.6+mc.1.21.1 (1).jar"
 hash = "e41ee06000fc95444a482018ec24b3f1e79eb111ca6b8ca119e61ceabf9136c5"
 
@@ -1481,10 +1485,6 @@ file = "mods/extra-mod-integrations-all-neoforge-1.0.3+1.21.1.jar"
 hash = "588bc09f0f43e04ef0c18d8e884197ffd4a0e605470f455cf0b5f1508cb994ba"
 
 [[files]]
-file = "mods/extra-vanilla-mobs-1.8.8-neoforge-mc1.21.1.jar"
-hash = "5951a22a10a8f18e67bbd6011edc0b94da559e5e1ec66ff00eb12376cf631815"
-
-[[files]]
 file = "mods/eyecrushing-1.0.5.jar"
 hash = "bf1219a8951526ecec7012df0ae3a7551bd989ca6d7f4445f38c5c4a01ba3be2"
 
@@ -1577,10 +1577,6 @@ file = "mods/leawind_third_person-3.0.3-beta+neoforge-1.21.jar"
 hash = "5befec8bc0040e9c92495492e1b37afbd871fa0b086a1e783cc8ad5c731f7f3b"
 
 [[files]]
-file = "mods/lfs_samurais_n_ninjas-1.1.1-neoforge-1.21.1.jar"
-hash = "340986f69561f1e8e1278ae549206394571f267d913f7346d03b76aff8c78c4f"
-
-[[files]]
 file = "mods/lithium-neoforge-0.15.4+mc1.21.1 (1).jar"
 hash = "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
 
@@ -1595,10 +1591,6 @@ hash = "cc961af6a77391628378c1c838e521415fa895062b13def493d27234ca527f3e"
 [[files]]
 file = "mods/lukis-grand-capitals-1.1.3.jar"
 hash = "58182dc8d306afd944e708e0480d939a9adc3fcdab75c0bebd122a32c63d3851"
-
-[[files]]
-file = "mods/mods.txt"
-hash = "28e6be2858335a09529ff06ecf34526753e4311451fa2c1734944be158b39c63"
 
 [[files]]
 file = "mods/moonlight-1.21.1-3.8.5-neoforge.jar"
