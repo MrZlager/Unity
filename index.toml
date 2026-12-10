@@ -1481,6 +1481,10 @@ file = "mods/emiffect-neoforge-2.1.6+mc1.21.1.jar"
 hash = "38fd4cb9ae7eee090f352c92b09dc54eb873363523d11b2354157d3214546816"
 
 [[files]]
+file = "mods/emisemble-1.4.0.jar"
+hash = "aeed3960c86bd0a51bf3dd499e044b559bb026e0ac5e99593bfdda7c4b1f6863"
+
+[[files]]
 file = "mods/end_remastered_promax-1.0.5.jar"
 hash = "186426b0f0160d7c0b09003a1e8c0d031527b0b8ee297d6c2aa0cd8a754c1cc2"
 
