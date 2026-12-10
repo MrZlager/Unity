@@ -1333,6 +1333,10 @@ file = "mods/azurelib-neo-1.21.1-3.2.10.jar"
 hash = "84fdf8cded12c61a2628e27a0513af64049c01d3af5edf90b26ed532689d4267"
 
 [[files]]
+file = "mods/baguettelib-1.21.1-NeoForge-2.0.7.jar"
+hash = "a1af3ae5c2945240bff3afa779621d9d8e21fb23bb6b1433f584e746735bae24"
+
+[[files]]
 file = "mods/balm-neoforge-1.21.1-21.0.68.jar"
 hash = "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5"
 
