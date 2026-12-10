@@ -1389,6 +1389,14 @@ file = "mods/copycats-3.0.11-mc.1.21.1-neoforge.jar"
 hash = "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
 
 [[files]]
+file = "mods/corpse-neoforge-1.21.1-1.1.22.jar"
+hash = "3733d86452b9ac572e924c2946e15e6b7052cc8fc990911f1c79b36ac3651b9f"
+
+[[files]]
+file = "mods/corpsecurioscompat-1.21.1-NeoForge-4.2.1.jar"
+hash = "0236bda4df5f57e708431278b355034f8f318492909809bd20945c393f5fc918"
+
+[[files]]
 file = "mods/create-1.21.1-6.0.10.jar"
 hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
 
