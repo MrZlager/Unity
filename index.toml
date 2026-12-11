@@ -1569,10 +1569,6 @@ file = "mods/imb-1.0.1.jar"
 hash = "aa94f8eace6212b331379fb738899060996c9305894dc68dbeb29bb9c1676b98"
 
 [[files]]
-file = "mods/immersive_gateways-neoforge-0.0.7.jar"
-hash = "1d01e4303a6f7b30139d29002966524c6907745dbac9440713e37ae011cf3e44"
-
-[[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
 hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
 
