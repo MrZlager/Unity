@@ -1293,6 +1293,10 @@ file = "mods/PresenceFootsteps-1.21.1-1.12.0-beta.1-1.21NeoForge.jar"
 hash = "ded9ea8677f407cbf280b0ee33866ae70859a7c476ef0f60fd35a9be2ee9b91a"
 
 [[files]]
+file = "mods/Quick-Skin-NeoForge-1.21.1-5.0.3.jar"
+hash = "3a3905922946ae7099b1da77fadf9fc70e4d6757bbd3ae1a2067e3aa53d6457c"
+
+[[files]]
 file = "mods/Structory_26.2_v1.3.7.jar"
 hash = "e9079b2bb9bc2efb9b0f1244376488e41f8b50f25415094d8f03dc753cdfb131"
 
@@ -1569,6 +1573,10 @@ file = "mods/imb-1.0.1.jar"
 hash = "aa94f8eace6212b331379fb738899060996c9305894dc68dbeb29bb9c1676b98"
 
 [[files]]
+file = "mods/immersive_gateways-neoforge-0.0.7.jar"
+hash = "1d01e4303a6f7b30139d29002966524c6907745dbac9440713e37ae011cf3e44"
+
+[[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
 hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
 
@@ -1663,6 +1671,10 @@ hash = "4a09b7a3c8ea4f5b79acadb405a18140fe20d882e6930403c46cc7ad49c5ec06"
 [[files]]
 file = "mods/puffish_biome_dither-1.0.0-1.21-neoforge.jar"
 hash = "6c58141b92f0af964cbf9cca0a7c41eab8e53ed3ed907c45857f562c53d91dee"
+
+[[files]]
+file = "mods/reliable_backpacks-neoforge-1.21.1-1.10.0.jar"
+hash = "626c7fc9636b5ccb6dc782cb8b7c4d844671a1be6121978f90c8f75b8e6a445a"
 
 [[files]]
 file = "mods/resourcefullib-neoforge-1.21-3.0.12.jar"
@@ -1771,6 +1783,10 @@ hash = "6a42b6f01bd96b496e5fcc07d4541bad1a699d9ec8ad58ad40d5dcfe23a7d4c7"
 [[files]]
 file = "mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge (1).jar"
 hash = "b5c30321b46cfaa521645a04aff89d2804d8167a25bb23ad4b1ae8da73093a2f"
+
+[[files]]
+file = "mods/zoomify-neoforge-1.5.0.jar"
+hash = "d21955b3ca75e61ac3de8c9b25faa27b729ceeb1d71b950d965c38d4e6abd2f6"
 
 [[files]]
 file = "resourcepacks/BookOfDragons_RU_pack-5.zip"
